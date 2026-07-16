@@ -1,0 +1,37 @@
+# よくある質問 (FAQ)
+
+### Q. 参加者も Mod を入れないといけませんか？
+
+いいえ。**End K not はホスト専用 Mod** です。ロビーホストだけが導入すれば動作し、他の参加者はバニラクライアントのまま追加役職を楽しめます。
+
+### Q. 公式サーバーでも使えますか？
+
+使えます。公式サーバー・カスタムサーバーのどちらでもフルに動作するよう作られています。
+
+### Q. Innersloth 公認の Mod ですか？
+
+いいえ、非公式の個人フォークです。Among Us の開発元である Innersloth は一切関与していません。**このMod の問題に関して Innersloth へ問い合わせないでください。**
+
+### Q. 無料ですか？
+
+はい。**GPL-3.0 の無料 Mod** で、全機能は今後も無料です。寄付は一切必須ではありません。詳細は [`FUNDING.md`](https://github.com/waffle-ful/Aeterna-End-K-not/blob/main/FUNDING.md) を参照してください。
+
+### Q. 不具合を見つけました。どこに報告すればいいですか？
+
+[Discord](https://discord.gg/sEYAFzD3a) が一番早く反応が返ってきます。[GitHub Issues](https://github.com/waffle-ful/Aeterna-End-K-not/issues) でも報告できますが、確認が遅れる場合があります。
+
+### Q. VOICEVOX の読み上げ音声を配信・録画で公開してもいいですか？
+
+VOICEVOX と使用キャラクターのクレジット表記をすれば公開可能です。キャラクターごとに個別の利用規約があるため、必ず [VOICEVOX 利用規約](https://voicevox.hiroshiba.jp/term/)と各キャラクターの規約を確認してください。表記例やキャラクター一覧は [[Credits]] にまとめています。
+
+### Q. BGM を自分の好きな曲に変えたい
+
+[[BGM Customization]] を参照してください。
+
+### Q. 開発に参加したい / コードを見たい
+
+ソースコードは GPL-3.0 で全公開されています。貢献方法は [`CONTRIBUTING.md`](https://github.com/waffle-ful/Aeterna-End-K-not/blob/main/CONTRIBUTING.md) を参照してください。
+
+### Q. まだ答えが見つかりません
+
+[Discord](https://discord.gg/sEYAFzD3a) で質問してください。
