@@ -11,7 +11,10 @@ End K not を利用する（Mod を導入する / ホストが立てたロビー
 
 友達同士の軽いイタズラはOKですが、相手が嫌がっている相手への嫌がらせはNGです。
 
-違反した場合、警告や BAN などの対応を取ることがあります。詳しいルールは [`CODE_OF_CONDUCT.md`](https://github.com/waffle-ful/Aeterna-End-K-not/blob/main/CODE_OF_CONDUCT.md) にまとまっています。
+違反した場合、開発チームや Discord のモデレーターが、警告や、**プロジェクトが運営している場（この GitHub リポジトリ・公式 Discord）からの一時的／恒久的な締め出し**といった対応を取ることがあります。詳しいルールは [`CODE_OF_CONDUCT.md`](https://github.com/waffle-ful/Aeterna-End-K-not/blob/main/CODE_OF_CONDUCT.md) にまとまっています。
+
+> [!NOTE]
+> End K not には、**開発チームが特定のプレイヤーに Mod を使わせない・ロビーに入れないようにする仕組みはありません**（今後も実装する予定はありません）。`/kick` や `/ban` はそのロビーのホストが自分の部屋に対して使うコマンドで、Ban リストもホストのパソコンの中にホストごとに保存されます。
 
 ## 免責事項
 
