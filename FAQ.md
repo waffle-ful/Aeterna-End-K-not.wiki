@@ -4,6 +4,22 @@
 
 いいえ。**End K not はホスト専用 Mod** です。ロビーホストだけが導入すれば動作し、他の参加者はバニラクライアントのまま追加役職を楽しめます。
 
+### Q. どうやって導入するのが一番かんたんですか？
+
+[`EndKnotInstaller.exe`](https://github.com/waffle-ful/Aeterna-End-K-not/releases/latest/download/EndKnotInstaller.exe) をダウンロードして、Among Us を終了してから実行するだけです。Steam 版 / Epic 版は自動で判別されます。手順の詳細は [[Installation]] を参照してください。
+
+### Q. インストーラーを実行したら Windows の青い警告が出ました
+
+コード署名をしていない個人配布の exe には必ず出る警告で、ウイルスが見つかったという意味ではありません。「詳細情報」→「実行」で進められます。ファイルが本物か確認する方法は [[Installation]] に書いてあります。
+
+### Q. バニラ（Mod なし）に戻したいです
+
+`Among Us` フォルダ直下の `winhttp.dll` を `winhttp.dll.disabled` にリネームすると、完全に素の Among Us として起動します。戻すときは名前を元に戻すだけです。
+
+### Q. アップデートしたら起動しなくなりました
+
+`Among Us\BepInEx\interop\` フォルダを削除してから起動し直してください。古い interop が残っていると起動に失敗することがあります。
+
 ### Q. 公式サーバーでも使えますか？
 
 使えます。公式サーバー・カスタムサーバーのどちらでもフルに動作するよう作られています。
