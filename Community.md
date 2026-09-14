@@ -19,5 +19,3 @@
 | 中国産わっふる | 開発・メンテナンス | [YouTube](https://www.youtube.com/@wafflewafflewafflewafflewaffle) |
 | トラ君の家 | 渉外・広報 | [YouTube](https://www.youtube.com/@taizen-q3j) |
 | チャコ | 渉外・広報 | — |
-
-コード改変の履歴は本リポジトリの git log および [`CHANGELOG.md`](https://github.com/waffle-ful/Aeterna-End-K-not/blob/main/CHANGELOG.md) で追跡できます。

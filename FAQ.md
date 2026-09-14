@@ -6,7 +6,7 @@
 
 ### Q. どうやって導入するのが一番かんたんですか？
 
-[`EndKnotInstaller.exe`](https://github.com/waffle-ful/Aeterna-End-K-not/releases/latest/download/EndKnotInstaller.exe) をダウンロードして、Among Us を終了してから実行するだけです。Steam 版 / Epic 版は自動で判別されます。手順の詳細は [[Installation]] を参照してください。
+[`EndKnotInstaller.exe`](https://github.com/waffle-ful/Aeterna-End-K-not/releases/latest/download/EndKnotInstaller.exe) をダウンロードして、Among Us を終了してから実行するだけです。Steam 版 / Epic 版はインストーラーが自動で判別します。手順の詳細は [[Installation]] に書いてあります。
 
 ### Q. インストーラーを実行したら Windows の青い警告が出ました
 
@@ -22,15 +22,15 @@
 
 ### Q. 公式サーバーでも使えますか？
 
-使えます。公式サーバー・カスタムサーバーのどちらでもフルに動作するよう作られています。
+使えます。公式サーバーとカスタムサーバーのどちらでも、機能に制限はありません。
 
 ### Q. Innersloth 公認の Mod ですか？
 
-いいえ、非公式の個人フォークです。Among Us の開発元である Innersloth は一切関与していません。**このMod の問題に関して Innersloth へ問い合わせないでください。**
+いいえ、非公式の個人フォークです。Among Us の開発元である Innersloth は一切関与していません。**この Mod の問題に関して Innersloth へ問い合わせないでください。**
 
 ### Q. 無料ですか？
 
-はい。**GPL-3.0 の無料 Mod** で、全機能は今後も無料です。寄付は一切必須ではありません。詳細は [`FUNDING.md`](https://github.com/waffle-ful/Aeterna-End-K-not/blob/main/FUNDING.md) を参照してください。
+はい。**GPL-3.0 の無料 Mod** です。機能に有料のものはなく、今後も作りません。寄付は一切必須ではありません。詳細は [`FUNDING.md`](https://github.com/waffle-ful/Aeterna-End-K-not/blob/main/FUNDING.md) を参照してください。
 
 ### Q. 不具合を見つけました。どこに報告すればいいですか？
 

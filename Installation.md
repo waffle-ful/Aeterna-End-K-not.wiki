@@ -15,7 +15,7 @@ End K not は **ホスト専用 Mod** です。ロビーホストだけが導入
 1. 「**詳細情報**」をクリック
 2. 出てきた「**実行**」ボタンをクリック
 
-心配な方は、実行前にファイルが本物か確認できます。PowerShell で以下を実行し、
+心配な方は、実行前にファイルが本物か確認できます。PowerShell で次を実行してください。
 
 ```powershell
 Get-FileHash "$env:USERPROFILE\Downloads\EndKnotInstaller.exe"
@@ -52,7 +52,7 @@ zip には BepInEx 本体・設定ファイル・カスタムリージョン追�
 ## 対応環境
 
 - **プラットフォーム**: Steam / Epic Games（Windows）
-- **対応 Among Us バージョン**: リリースページに記載のバージョンに準拠（リリースごとに固定されています）
+- **対応 Among Us バージョン**: リリースごとに固定です（[Releases](https://github.com/waffle-ful/Aeterna-End-K-not/releases) に記載）
 - **参加側**: Mod 不要（バニラクライアントのままで参加可能）。公式サーバー・カスタムサーバーどちらでもフルに動作します。
 
 ## 困ったときは

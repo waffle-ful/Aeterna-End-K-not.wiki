@@ -64,7 +64,7 @@ End K not は [Endless Host Roles](https://github.com/Gurge44/EndlessHostRoles) 
 - Special Thanks: Seleneous / thewhiskas27 / HyperAtill / Sil
 - 翻訳: Dx (PT-BR) / PH_Gaming (PT-BR) / Tomix (PT-BR) / HyperAtill (RU) / ABoringCat (ZH-CN) / Reborn (ZH-CN) / Pomelo (ZH-TW) / Polan (JP) / DoArc (ES) / Kurma (ID) / Gurge44 (HU) / Æ (KO)
 
-> 本 Mod の `Resources/Lang/` は EHR の翻訳を引き継いでいるため、上記の翻訳者の成果がそのまま含まれています。
+> 本 Mod の `Resources/Lang/` は EHR の翻訳を引き継いでいるため、この翻訳者の皆さんの成果がそのまま入っています。
 
 **[TownOfHost-K](https://github.com/KYMario/TownOfHost-K)**
 
@@ -82,10 +82,10 @@ End K not は [Endless Host Roles](https://github.com/Gurge44/EndlessHostRoles) 
 
 ## Music Credits
 
-自称芸術家みーさん様のBGMが使われています
+自称芸術家みーさん様の BGM を使わせていただいています
 - [HURT RECORD](https://www.hurtrecord.com/bgm/46/zero-no-heya.html)
 
-もっぴーさうんど様・こおろぎ様・蒲鉾さちこ様のBGMが使われています
+もっぴーさうんど様・こおろぎ様・蒲鉾さちこ様の BGM を使わせていただいています
 - [DOVA-SYNDROME](https://dova-s.jp/)
 
 ## 効果音クレジット
@@ -101,14 +101,14 @@ End K not は [Endless Host Roles](https://github.com/Gurge44/EndlessHostRoles) 
 
 ## VOICEVOX（音声読み上げ）
 
-クルーごとの読み上げ機能は、無料のテキスト読み上げソフト **[VOICEVOX](https://voicevox.hiroshiba.jp/)** を利用しています。End K not は音声データを同梱しておらず、ホストのパソコンにインストールされた VOICEVOX に実行時に喋らせています。
+クルーごとの読み上げ機能は、無料のテキスト読み上げソフト **[VOICEVOX](https://voicevox.hiroshiba.jp/)** を利用しています。End K not は音声データを同梱しておらず、ホストのパソコンに入っている VOICEVOX へ、その場で喋らせています。
 
 > [!IMPORTANT]
 > **配信・録画で読み上げ音声を公開する場合は、VOICEVOX と使用キャラクターのクレジット表記が必要です。**
 > 表記例: `VOICEVOX:ずんだもん`
 > キャラクターごとに個別の利用規約があるため、[VOICEVOX 利用規約](https://voicevox.hiroshiba.jp/term/)と各キャラクターの規約を必ずご確認ください。
 
-読み上げに使われるキャラクターは、ホストが導入している VOICEVOX の音声によって変わります（インストール済みの声と ID の一覧は `BepInEx/config/EndKnot_VoiceVox_Speakers.txt` に出力されます）。以下に VOICEVOX の全キャラクターのクレジットを記載します：
+読み上げに使われるキャラクターは、ホストが導入している VOICEVOX の音声によって変わります（インストール済みの声と ID の一覧は `BepInEx/config/EndKnot_VoiceVox_Speakers.txt` に書き出します）。VOICEVOX の全キャラクターのクレジットは次のとおりです。
 
 四国めたん / ずんだもん / 春日部つむぎ / 雨晴はう / 波音リツ / 玄野武宏 / 白上虎太郎 / 青山龍星 / 冥鳴ひまり / 九州そら / もち子さん / 剣崎雌雄 / WhiteCUL / 後鬼 / No.7 / ちび式じい / 櫻歌ミコ / 小夜/SAYO / ナースロボ＿タイプＴ / †聖騎士 紅桜† / 雀松朱司 / 麒ヶ島宗麟 / 春歌ナナ / 猫使アル / 猫使ビィ / 中国うさぎ / 栗田まろん / あいえるたん / 満別花丸 / 琴詠ニア / Voidoll / ぞん子 / 中部つるぎ / 離途 / 黒沢冴白 / ユーレイちゃん / 東北ずん子 / 東北きりたん / 東北イタコ / あんこもん / 夜語トバリ / 暁記ミタマ / 里石ユカ
 

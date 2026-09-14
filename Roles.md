@@ -2,7 +2,7 @@
 
 実装済みは合計 **682 役職**（陣営別役職 536 + サブ役職・アドオン 146）。陣営ごとに整理しています。
 
-各役職の効果や設定は、ゲーム内で `/r <役職名>` または `/myrole` を実行すると確認できます。役職名で検索できるので、このページでは一覧の概要のみ掲載します。
+各役職の効果や設定は、ゲーム内で `/r <役職名>` または `/myrole` を実行すると確認できます。役職名でそのまま検索できます。
 
 ## 陣営別の内訳
 
@@ -11,14 +11,14 @@
 | インポスター | 170（ヴァニラ 4 + リメイク 4 + カスタム 162） |
 | クルーメイト | 178（ヴァニラ 6 + リメイク 7 + カスタム 165） |
 | ニュートラル | 137 |
-| カバン (Coven) | 21 |
+| カヴン (Coven) | 21 |
 | ゲームモード専用 | 28 |
 | その他 | 2（GM / Convict） |
 | サブ役職（アドオン） | 146 |
 
 ## 全役職の名前一覧
 
-役職名の完全な一覧はボリュームが大きいため、リポジトリの [`ROLES.md`](https://github.com/waffle-ful/Aeterna-End-K-not/blob/main/ROLES.md) に陣営別の表としてまとめています。日本語 / 英語表記の対応はそちらを参照してください（英語版は [`ROLES-EN.md`](https://github.com/waffle-ful/Aeterna-End-K-not/blob/main/ROLES-EN.md)）。
+役職名の完全な一覧は、リポジトリの [`ROLES.md`](https://github.com/waffle-ful/Aeterna-End-K-not/blob/main/ROLES.md) に陣営別の表としてまとめています。日本語 / 英語表記の対応はそちらを参照してください（英語版は [`ROLES-EN.md`](https://github.com/waffle-ful/Aeterna-End-K-not/blob/main/ROLES-EN.md)）。
 
 ## 注目役職
 
