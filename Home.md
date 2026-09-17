@@ -18,7 +18,7 @@
 | ページ | 内容 |
 |---|---|
 | [[Installation]] | 導入手順 |
-| [[Features]] | End K not 独自の機能紹介（配信サポート・Backrooms ロビー・EKM エディタなど） |
+| [[Features]] | End K not の機能紹介（配信サポート・Backrooms ロビー・EKM エディタなど） |
 | [[Roles]] | 役職一覧（陣営別カテゴリと件数） |
 | [[Commands]] | チャットコマンド一覧の概要 |
 | [[BGM Customization]] | BGM を自前の楽曲に差し替える方法 |
